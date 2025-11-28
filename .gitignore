@@ -1,0 +1,17 @@
+# OS junk
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Python (if relevant)
+__pycache__/
+*.pyc
+.env
+.venv/
+
+# Node (if relevant)
+node_modules/
+dist/
+build/
