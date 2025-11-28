@@ -1,0 +1,45 @@
+{
+  "name": "MoodEntry",
+  "type": "object",
+  "properties": {
+    "user_email": {
+      "type": "string",
+      "description": "User who logged mood"
+    },
+    "partnership_id": {
+      "type": "string",
+      "description": "Associated partnership"
+    },
+    "mood": {
+      "type": "string",
+      "enum": [
+        "amazing",
+        "happy",
+        "good",
+        "okay",
+        "low",
+        "stressed"
+      ],
+      "description": "Daily mood"
+    },
+    "emoji": {
+      "type": "string",
+      "description": "Emoji representation"
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date of entry"
+    },
+    "note": {
+      "type": "string",
+      "description": "Optional note"
+    }
+  },
+  "required": [
+    "user_email",
+    "partnership_id",
+    "mood",
+    "date"
+  ]
+}

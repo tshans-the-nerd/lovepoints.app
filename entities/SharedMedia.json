@@ -1,0 +1,42 @@
+{
+  "name": "SharedMedia",
+  "type": "object",
+  "properties": {
+    "partnership_id": {
+      "type": "string",
+      "description": "ID of the partnership"
+    },
+    "uploaded_by": {
+      "type": "string",
+      "description": "Email of uploader"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "image",
+        "video",
+        "audio",
+        "url"
+      ],
+      "description": "Type of media"
+    },
+    "url": {
+      "type": "string",
+      "description": "URL to the media or link"
+    },
+    "title": {
+      "type": "string",
+      "description": "Optional title or description"
+    },
+    "thumbnail_url": {
+      "type": "string",
+      "description": "Thumbnail for videos"
+    }
+  },
+  "required": [
+    "partnership_id",
+    "uploaded_by",
+    "type",
+    "url"
+  ]
+}

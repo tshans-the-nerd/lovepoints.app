@@ -1,0 +1,50 @@
+{
+  "name": "LovePoint",
+  "type": "object",
+  "properties": {
+    "partnership_id": {
+      "type": "string",
+      "description": "ID of the partnership"
+    },
+    "sender_email": {
+      "type": "string",
+      "description": "Email of sender"
+    },
+    "receiver_email": {
+      "type": "string",
+      "description": "Email of receiver"
+    },
+    "amount": {
+      "type": "number",
+      "default": 1,
+      "description": "Number of points sent"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "communication",
+        "gesture",
+        "experience",
+        "support",
+        "intimacy",
+        "other"
+      ],
+      "default": "gesture",
+      "description": "Type of love point"
+    },
+    "message": {
+      "type": "string",
+      "description": "Optional message with the points"
+    },
+    "proximity_bonus": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether proximity bonus was applied"
+    }
+  },
+  "required": [
+    "partnership_id",
+    "sender_email",
+    "receiver_email"
+  ]
+}

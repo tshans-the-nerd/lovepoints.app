@@ -1,0 +1,52 @@
+{
+  "name": "Partnership",
+  "type": "object",
+  "properties": {
+    "user1_email": {
+      "type": "string",
+      "description": "Email of first partner"
+    },
+    "user2_email": {
+      "type": "string",
+      "description": "Email of second partner"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "active"
+      ],
+      "default": "pending",
+      "description": "Partnership status"
+    },
+    "level": {
+      "type": "number",
+      "default": 1,
+      "description": "Relationship level"
+    },
+    "level_name": {
+      "type": "string",
+      "default": "Explorers",
+      "description": "Current level name"
+    },
+    "total_points": {
+      "type": "number",
+      "default": 0,
+      "description": "Total points exchanged"
+    },
+    "current_streak": {
+      "type": "number",
+      "default": 0,
+      "description": "Days of consecutive interaction"
+    },
+    "last_interaction_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Last date points were exchanged"
+    }
+  },
+  "required": [
+    "user1_email",
+    "user2_email"
+  ]
+}

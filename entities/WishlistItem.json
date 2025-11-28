@@ -1,0 +1,50 @@
+{
+  "name": "WishlistItem",
+  "type": "object",
+  "properties": {
+    "partnership_id": {
+      "type": "string",
+      "description": "ID of the partnership"
+    },
+    "title": {
+      "type": "string",
+      "description": "Name of the reward"
+    },
+    "description": {
+      "type": "string",
+      "description": "Details about the reward"
+    },
+    "points_required": {
+      "type": "number",
+      "description": "Points needed to unlock"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "date",
+        "trip",
+        "relaxation",
+        "intimate",
+        "creative",
+        "other"
+      ],
+      "default": "date",
+      "description": "Type of reward"
+    },
+    "unlocked": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether the reward has been claimed"
+    },
+    "unlocked_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date when unlocked"
+    }
+  },
+  "required": [
+    "partnership_id",
+    "title",
+    "points_required"
+  ]
+}

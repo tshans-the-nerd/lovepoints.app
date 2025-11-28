@@ -1,0 +1,52 @@
+{
+  "name": "Quest",
+  "type": "object",
+  "properties": {
+    "partnership_id": {
+      "type": "string",
+      "description": "ID of the partnership"
+    },
+    "title": {
+      "type": "string",
+      "description": "Quest name"
+    },
+    "description": {
+      "type": "string",
+      "description": "Quest details"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "daily",
+        "weekly",
+        "special"
+      ],
+      "default": "daily",
+      "description": "Quest frequency"
+    },
+    "progress": {
+      "type": "number",
+      "default": 0,
+      "description": "Current progress"
+    },
+    "goal": {
+      "type": "number",
+      "description": "Target to complete"
+    },
+    "completed": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether quest is done"
+    },
+    "expires_date": {
+      "type": "string",
+      "format": "date",
+      "description": "When quest expires"
+    }
+  },
+  "required": [
+    "partnership_id",
+    "title",
+    "goal"
+  ]
+}
